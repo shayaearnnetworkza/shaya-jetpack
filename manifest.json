@@ -4,8 +4,8 @@
 "description":"Fly, collect coins, dodge lasers and missiles. Free game from Shaya Earn Network.",
 "start_url":"./index.html",
 "scope":"./",
-"display":"fullscreen",
-"orientation":"landscape",
+"display":"standalone",
+"orientation":"portrait",
 "background_color":"#05070d",
 "theme_color":"#0b1020",
 "icons":[
