@@ -1,4 +1,4 @@
-const CACHE = 'shaya-jetpack-v6';
+const CACHE = 'shaya-jetpack-v7';
 const FILES = [
   './',
   './index.html',
