@@ -1,10 +1,11 @@
 {
 "name":"Shaya Jetpack",
 "short_name":"Jetpack",
-"description":"Fly, collect coins, dodge lasers and missiles",
+"description":"Fly, collect coins, dodge lasers and missiles. Free game from Shaya Earn Network.",
 "start_url":"./index.html",
-"display":"standalone",
-"orientation":"portrait",
+"scope":"./",
+"display":"fullscreen",
+"orientation":"landscape",
 "background_color":"#05070d",
 "theme_color":"#0b1020",
 "icons":[
